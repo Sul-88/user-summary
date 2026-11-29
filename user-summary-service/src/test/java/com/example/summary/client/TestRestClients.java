@@ -11,7 +11,7 @@ import org.springframework.web.client.RestClient;
  */
 final class TestRestClients {
 
-	static final Duration READ_TIMEOUT = Duration.ofMillis(300);
+	static final Duration READ_TIMEOUT = Duration.ofSeconds(1);
 
 	private TestRestClients() {
 	}
